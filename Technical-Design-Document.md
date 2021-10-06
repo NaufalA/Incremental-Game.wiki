@@ -1,5 +1,18 @@
 # Introduction
-Sesuai namanya,ini adalah game incremental dimana pemain melakukan tap berulang-ulang
+Sesuai namanya,ini adalah game incremental dimana pemain melakukan tap berulang-ulang untuk mengumpulkan gold, gold kemudian bisa digunakan untuk membeli resource baru atau meningkatkan resource yang sudah ada untuk meningkatkan gold yang terkumpul per tap.
+
+## Purpose & Objective
+Incremental Game ini ditujukan untuk dimainkan untuk mengisi waktu luang atau menambah hal untuk dipikirkan dalam tumpukan multitask pemain.
+Tujuan utama memainkan game ini adalah mengumpulkan gold sebanyak banyak nya, membuka dan meningkatkan resource setinggi-tinggi nya, dan membuka semua achievement.
+
+## Project Scope
+Di dalam game ini diimplementasika fitur-fitur berikut:
+- Gold auto collection
+- Resource unlock & upgrade
+- Static game object animation
+- Object pooling system untuk tap feedback
+- Achievement system
+
 
 # Technical Overview
 
