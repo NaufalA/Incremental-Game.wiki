@@ -52,7 +52,18 @@ menggunakan fitur Physics2D dari Unity untuk mempermudah pengerjaan.
 ![Activity Diagram](https://drive.google.com/uc?export=view&id=156AD5YwxH4_WMQ7U55QzWdJ2XTQPrrbs)
 
 # Administrative Data
+## Firebase
+| Item           | Value                                 | Note |
+|----------------|---------------------------------------|------|
+| Project Number | 609829540925                          |      |
+| Project ID     | si-incremental-game-40b42             |      |
+| Storage Bucket | si-incremental-game-40b42.appspot.com |      |
 
+## Client Data
+| Item          | Value                       | Note                                                |
+|---------------|-----------------------------|-----------------------------------------------------|
+| Package Name  | com.naufala.incrementalgame | app package that appears on device's Android folder |
+| Mobile App ID | 1:609829540925:android:cba1ce384c0b6ddb300654 |                                   |
 
 # Reusable Codes
 
