@@ -1,3 +1,5 @@
+Version history could be found [here](https://github.com/NaufalA/Incremental-Game/wiki/Technical-Design-Document/_history) ↑↑↑
+
 # Introduction
 Sesuai namanya,ini adalah game incremental dimana pemain melakukan tap berulang-ulang untuk mengumpulkan gold, gold kemudian bisa digunakan untuk membeli resource baru atau meningkatkan resource yang sudah ada untuk meningkatkan gold yang terkumpul per tap.
 
@@ -49,7 +51,7 @@ menggunakan fitur Physics2D dari Unity untuk mempermudah pengerjaan.
 ![Class Diagram](https://drive.google.com/uc?export=view&id=1mxJFwwP50ZdexAakkihrd_oup_e32Woh)
 
 ## Activity Diagram
-![Activity Diagram](https://drive.google.com/uc?export=view&id=156AD5YwxH4_WMQ7U55QzWdJ2XTQPrrbs)
+![Activity Diagram](https://drive.google.com/uc?export=view&id=1EtcyS9_PBH2svvBE5xIS4xvYJAX6fIeX)
 
 # Administrative Data
 ## Firebase
